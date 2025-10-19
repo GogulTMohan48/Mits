@@ -5,6 +5,7 @@ import gallery2 from '../../assets/images/gallery2.jpg';
 import gallery3 from '../../assets/images/gallery3.jpg';
 import gallery4 from '../../assets/images/gallery4.jpg';
 import gallery5 from '../../assets/images/gallery5.jpg';
+import gallery6 from '../../assets/images/gallery6.jpg';
 
 const images = [
   { src: gallery1, alt: 'Resort Pool View' },
@@ -12,6 +13,7 @@ const images = [
   { src: gallery3, alt: 'Mountain Landscape' },
   { src: gallery4, alt: 'Fine Dining Restaurant' },
   { src: gallery5, alt: 'Spa and Wellness Center' },
+  { src: gallery6, alt: 'Food counter' }
 ];
 
 const Gallery: React.FC = () => {

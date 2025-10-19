@@ -18,7 +18,7 @@ function Header() {
 
   return (
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
-      <h1 className="header-title">Heavenly Peak</h1>
+      <h1 className="header-title">Welcome</h1>
       <nav className="header-nav">
         <Link to="/">Home</Link>
         <Link to="/admin/bookings">Admin</Link>
