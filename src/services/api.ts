@@ -24,6 +24,5 @@ export const createBooking = (data: BookingData) => {
 };
 
 export const getBookings = () => {
-  // Explicitly type the response data
   return apiClient.get<Booking[]>('/bookings');
 };

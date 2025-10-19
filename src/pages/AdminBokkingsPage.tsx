@@ -31,7 +31,7 @@ const AdminBookingsPage = () => {
     <div className="admin-bookings-container">
       <div className="admin-bookings-card">
         <div className="admin-header">
-          <h1>Admin Bookings</h1>
+          <h1>Resort Bookings</h1>
         </div>
         {bookings.length > 0 ? (
           <table className="bookings-table">

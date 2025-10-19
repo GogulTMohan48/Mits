@@ -3,7 +3,6 @@
   top: 0;
   left: 0;
   width: 100%;
-  /* A semi-transparent dark background for a modern look */
   background-color: rgba(23, 37, 84, 0.8);
   color: white;
   padding: 1rem 2rem;
@@ -18,7 +17,6 @@
 }
 
 .header.scrolled {
-  /* Make it slightly more opaque on scroll */
   background-color: rgba(23, 37, 84, 0.95);
 }
 
@@ -38,7 +36,7 @@
 }
 
 .header-nav a:hover {
-  color: #93c5fd; /* A lighter blue for hover effect */
+  color: #93c5fd; 
 }
 
 .header-nav a:last-child {
