@@ -1,7 +1,7 @@
 .btn {
   font-weight: bold;
   border-radius: 0.5rem;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease;
   cursor: pointer;
   border: none;
 }
@@ -12,11 +12,13 @@
 }
 
 .btn-primary {
-  background-color: #2563eb;
+  background-image: linear-gradient(to right, #3b82f6, #6366f1);
   color: white;
 }
 .btn-primary:hover {
-  background-color: #1d4ed8;
+  background-image: linear-gradient(to right, #2563eb, #4f46e5);
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+  transform: translateY(-2px);
 }
 
 .btn-sm {
@@ -28,6 +30,7 @@
   font-size: 1rem;
 }
 .btn-lg {
-  padding: 0.75rem 2rem;
-  font-size: 1.125rem;
+  padding: 1rem 2.5rem;
+  font-size: 1.25rem;
+  text-transform: uppercase;
 }

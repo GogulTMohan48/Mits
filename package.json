@@ -20,6 +20,12 @@
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
+  "devDependencies": {
+  "@types/react": "^19.2.2"
+},
+"overrides": {
+  "@types/react": "^19.2.2"
+},
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
@@ -48,8 +54,5 @@
     "jsx": "react-jsx",
     "jsxImportSource": "react",
     "types": ["react/next"]
-  },
-  "overrides": {
-    "@types/react": "18.3.3"
   }
 }

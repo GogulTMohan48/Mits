@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-// Make sure to add these images to your assets folder
 import './Gallery.css';
 import gallery1 from '../../assets/images/gallery1.jpg';
 import gallery2 from '../../assets/images/gallery2.jpg';

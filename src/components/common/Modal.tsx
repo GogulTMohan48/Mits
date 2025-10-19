@@ -1,4 +1,3 @@
-// src/components/common/Modal.tsx
 import React from 'react';
 import './Modal.css';
 

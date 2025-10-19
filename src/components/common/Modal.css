@@ -15,11 +15,11 @@
 .modal-container {
   display: flex;
   background-color: white;
-  border-radius: 0.75rem; /* Slightly larger radius */
+  border-radius: 0.75rem; 
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   width: 100%;
-  max-width: 56rem; /* max-w-3xl, to accommodate two columns */
-  overflow: hidden; /* Ensures the overlay respects the border-radius */
+  max-width: 56rem; 
+  overflow: hidden; 
 }
 
 .modal-image-side {
@@ -35,7 +35,6 @@
   flex-direction: column;
 }
 
-/* Hide the image on smaller screens */
 @media (max-width: 768px) {
   .modal-image-side {
     display: none;

@@ -1,0 +1,96 @@
+.admin-bookings-container {
+  /* Add padding-top to push content below the fixed header */
+  padding: 8rem 2rem 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.admin-bookings-card {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  padding: 2rem;
+}
+
+.admin-header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.admin-bookings-card h1 {
+  font-size: 2rem;
+  color: #1f2937;
+}
+
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background-color: transparent;
+}
+
+.bookings-table thead {
+  background-color: #f9fafb;
+}
+
+.bookings-table th,
+.bookings-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.bookings-table th {
+  font-weight: 600;
+  color: #374151;
+}
+
+.bookings-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.error-message {
+  color: #ef4444;
+  background-color: #fee2e2;
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid #fca5a5;
+}
+
+.no-bookings-message {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: transparent;
+  border-radius: 8px;
+}
+
+.no-bookings-message h2 {
+  font-size: 1.5rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.no-bookings-message p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.home-button {
+  display: inline-block;
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.home-button:hover {
+  background-color: #2563eb;
+}

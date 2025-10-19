@@ -1,14 +1,27 @@
-import React from 'react';
-import './Header.css'; // We created this CSS file in the last step
+import React, { useState, useEffect } from 'react';
+import './Header.css'; 
+import { Link } from 'react-router-dom';
 
 function Header() {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
   return (
-    <header className="header">
-      <h1 className="header-title">My Application</h1>
+    <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
+      <h1 className="header-title">Heavenly Peak</h1>
       <nav className="header-nav">
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
+        <Link to="/">Home</Link>
+        <Link to="/admin/bookings">Admin</Link>
       </nav>
     </header>
   );
