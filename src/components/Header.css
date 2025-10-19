@@ -1,0 +1,21 @@
+.header {
+  background-color: #3b82f6; /* Equivalent to bg-blue-500 */
+  color: white;
+  padding: 1rem; /* Equivalent to p-4 */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 1.5rem; /* Equivalent to text-2xl */
+  font-weight: bold;
+}
+
+.header-nav a {
+  margin-right: 1rem; /* Equivalent to mr-4 */
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,61 @@
+.services-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #f9fafb;
+}
+
+.services-container {
+  text-align: center;
+}
+
+.services-title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.services-subtitle {
+  font-size: 1.125rem;
+  color: #4b5563;
+  margin-bottom: 3rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+.service-item {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-item .icon-container {
+  margin-bottom: 1rem;
+}
+
+.service-item .icon-accommodation {
+  color: #3b82f6; /* blue-500 */
+}
+
+.service-item .icon-adventure {
+  color: #22c55e; /* green-500 */
+}
+
+.service-item .icon-spa {
+  color: #a855f7; /* purple-500 */
+}
+
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

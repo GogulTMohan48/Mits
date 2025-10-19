@@ -1,0 +1,80 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.modal-container {
+  display: flex;
+  background-color: white;
+  border-radius: 0.75rem; /* Slightly larger radius */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 56rem; /* max-w-3xl, to accommodate two columns */
+  overflow: hidden; /* Ensures the overlay respects the border-radius */
+}
+
+.modal-image-side {
+  width: 40%;
+  background-image: url('../../assets/images/gallery5.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.modal-content-side {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hide the image on smaller screens */
+@media (max-width: 768px) {
+  .modal-image-side {
+    display: none;
+  }
+  .modal-content-side {
+    width: 100%;
+  }
+  .modal-container {
+    max-width: 28rem;
+  }
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+  flex-grow: 1;
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.modal-close-button {
+  background: transparent;
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #9ca3af;
+}
+
+.modal-close-button:hover {
+  color: #111827;
+}
